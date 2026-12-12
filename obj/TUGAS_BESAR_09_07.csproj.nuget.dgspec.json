@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\KULIAH\\ALPRO\\TUGAS_BESAR_09_07\\TUGAS_BESAR_09_07.csproj": {}
+    "D:\\KULIAH\\ALPRO\\UniCommute\\TUGAS_BESAR_09_07.csproj": {}
   },
   "projects": {
-    "D:\\KULIAH\\ALPRO\\TUGAS_BESAR_09_07\\TUGAS_BESAR_09_07.csproj": {
+    "D:\\KULIAH\\ALPRO\\UniCommute\\TUGAS_BESAR_09_07.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\KULIAH\\ALPRO\\TUGAS_BESAR_09_07\\TUGAS_BESAR_09_07.csproj",
+        "projectUniqueName": "D:\\KULIAH\\ALPRO\\UniCommute\\TUGAS_BESAR_09_07.csproj",
         "projectName": "TUGAS_BESAR_09_07",
-        "projectPath": "D:\\KULIAH\\ALPRO\\TUGAS_BESAR_09_07\\TUGAS_BESAR_09_07.csproj",
+        "projectPath": "D:\\KULIAH\\ALPRO\\UniCommute\\TUGAS_BESAR_09_07.csproj",
         "packagesPath": "C:\\Users\\r4k4p\\.nuget\\packages\\",
-        "outputPath": "D:\\KULIAH\\ALPRO\\TUGAS_BESAR_09_07\\obj\\",
+        "outputPath": "D:\\KULIAH\\ALPRO\\UniCommute\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\r4k4p\\AppData\\Roaming\\NuGet\\NuGet.Config"
