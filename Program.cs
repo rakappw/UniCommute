@@ -1,6 +1,4 @@
-﻿using System;
- 
-class Program
+﻿class Program
 {
     static void Main(string[] args_0907)
     {
@@ -13,9 +11,9 @@ class Program
             while (aplikasiBerjalan_0907)
             {
                 Console.Clear();
-                Console.WriteLine("=================================");
-                Console.WriteLine("          UNICOMMUTE");
-                Console.WriteLine("=================================");
+                Console.WriteLine("୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧");
+                Console.WriteLine("                 UNICOMMUTE                     ");
+                Console.WriteLine("୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୨୧");
                 Console.WriteLine("Sistem Pencarian Rute Transportasi");
  
                 string role_0907 = ModulLogin.Login();
@@ -31,7 +29,9 @@ class Program
                     while (!kembali_0907)
                     {
                         Console.Clear();
-                        Console.WriteLine("========== MENU ADMIN ==========");
+                        Console.WriteLine("୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧");
+                        Console.WriteLine("                   MENU ADMIN                 ");
+                        Console.WriteLine("୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧୨୧");
                         Console.WriteLine("1. Tambah dan Lihat Rute");
                         Console.WriteLine("2. Ubah dan Hapus Rute");
                         Console.WriteLine("3. Logout");
