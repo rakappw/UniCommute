@@ -1,7 +1,7 @@
 ﻿// Kelas: SI-26-09
 // Kelompok: 07
 // Anggota Kelompok:
-// 1. Raka Pratama Putra Wibowo (102022300002)
+// 1. Raka Pratama Putra Wibowo (110012600033)
 // 2. Airin Helya Sondari Daulay (110012600155)
 // 3. Adinda Abigail Purnomo (110012600316)
 // 4. Rafif Azka Fadhilah (110012600200)
