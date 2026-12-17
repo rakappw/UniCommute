@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TUGAS_BESAR_09_07")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+99e5abed2ce80f3e29d748cd8b0bb1a2b401f9de")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2982b86814e1a1a3c8983defb8729041b6c3bd6e")]
 [assembly: System.Reflection.AssemblyProductAttribute("TUGAS_BESAR_09_07")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TUGAS_BESAR_09_07")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
